@@ -2,7 +2,7 @@
 - [ ] 8x USB-C Ports utilizing a USB hub IC
 - [ ] 1 x USB-C Port dedicated for updating the CM4 and for power delivery (replacing the traditional 12V DC input)
 - [ ] 1 x MBD connection for Castles S1U2 pin terminal
-- [ ] 1x J17 Standard Fan Connector
+- [ ] 1 x J17 Standard Fan Connector
 - [ ] 1 x 3.5 mm audio output jack
 - [ ] 1 x RJ45 Ethernet Port
 - [ ] 1 x JST Female Port for a temperature sensor (compatible with DS18B20; VCC, GND, DATA)

@@ -2,11 +2,11 @@
 - [ ] 8x USB-C Ports utilizing a USB hub IC
 - [ ] 1 x USB-C Port dedicated for updating the CM4 and for power delivery (replacing the traditional 12V DC input)
 - [ ] 1 x MBD connection for Castles S1U2 pin terminal
-- [ ] 1 x J17 Standard Fan Connector
 - [ ] 1 x 3.5 mm audio output jack
 - [ ] 1 x RJ45 Ethernet Port
 - [ ] 1 x JST Female Port for a temperature sensor (compatible with DS18B20; VCC, GND, DATA)
 - [ ] 4 x JST Female Ports for relay boards (VCC, GND, DATA)
-- [ ] RTC with battery socket
 - [ ] Capability to wake the CM4 from sleep modes
-- [ ] Various Jumpers to disable specific features such as wireless connectivity and EEPROM writing
+- [x] 1 x J17 Standard Fan Connector
+- [x] RTC with battery socket
+- [x] Various Jumpers to disable specific features such as wireless connectivity and EEPROM writing

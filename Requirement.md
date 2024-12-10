@@ -1,6 +1,6 @@
-- [ ] 1 x 3.5 mm audio output jack
 - [ ] 1 x JST Female Port for a temperature sensor (compatible with DS18B20; VCC, GND, DATA)
 - [ ] Capability to wake the CM4 from sleep modes
+- [x] 1 x 3.5 mm audio output jack
 - [x] 1 x MBD connection for Castles S1U2 pin terminal
 - [x] 4 x JST Female Ports for relay boards (VCC, GND, DATA)
 - [x] 2x Full-Size HDMI 2.0 Ports

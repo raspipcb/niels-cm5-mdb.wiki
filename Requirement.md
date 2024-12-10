@@ -1,4 +1,4 @@
-- [ ] 1 x MBD connection for Castles S1U2 pin terminal
+- [x] 1 x MBD connection for Castles S1U2 pin terminal
 - [ ] 1 x 3.5 mm audio output jack
 - [ ] 1 x JST Female Port for a temperature sensor (compatible with DS18B20; VCC, GND, DATA)
 - [ ] 4 x JST Female Ports for relay boards (VCC, GND, DATA)
